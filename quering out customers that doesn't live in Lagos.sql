@@ -1,0 +1,13 @@
+
+SELECT * 
+FROM CUSTOMERS
+WHERE city NOT IN ('Lagos');
+/* GETTING CUSTOMERS THAT DOESN'T LIVE IN LAGOS */
+
+
+
+
+
+
+
+
